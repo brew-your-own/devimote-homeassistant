@@ -1,8 +1,9 @@
 # SPDX-FileCopyrightText: 2020 Dimitris Lampridis <dlampridis@gmail.com>
+# SPDX-FileCopyrightText: 2026 Renaud Bruyeron <bruyeron@gmail.com>
 #
 # SPDX-License-Identifier: CC0-1.0
 
-name: Lint and Test
+name: Lint
 
 on: [push, pull_request, workflow_dispatch]
 
@@ -16,7 +17,7 @@ jobs:
 
     strategy:
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        python-version: ["3.12", "3.13"]
 
     steps:
     - uses: actions/checkout@v6.0.2
@@ -27,8 +28,6 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install -e ".[dev,cli,gui]"
-    - name: Test with pytest
-      run: pytest
+        pip install pylint "pydevialet-expert-nonpro @ git+https://github.com/gnulabis/devimote@v0.2.0"
     - name: Analysing the code with pylint
-      run: pylint src/pydevialet_expert_nonpro tests gui custom_components
+      run: pylint custom_components
