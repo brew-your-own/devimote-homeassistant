@@ -1,6 +1,9 @@
 {
   "domain": "devialet_expert_remote",
   "name": "Devialet Expert (non-Pro) Remote",
+  "categories": [
+    "media_entertainment.speakers_audio"
+  ],
   "codeowners": [
     "@brew-your-own"
   ],

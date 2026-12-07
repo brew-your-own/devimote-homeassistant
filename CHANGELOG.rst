@@ -21,6 +21,8 @@ Changed
   minimum Home Assistant version moved to ``hacs.json``. The brand icon is now 256 px, with a
   512 px ``icon@2x.png``.
 - CI validates the integration with hassfest and the HACS action.
+- The manifest declares the ``media_entertainment.speakers_audio`` category.
+- A ``LICENSE`` file at the repository root, so GitHub and HACS detect the licence.
 
 Added
 -----
