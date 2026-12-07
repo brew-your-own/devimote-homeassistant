@@ -4,13 +4,13 @@ SPDX-FileCopyrightText: 2026 Renaud Bruyeron <bruyeron@gmail.com>
 SPDX-License-Identifier: CC0-1.0
 -->
 
-# Devialet Expert (non-Pro) Remote for Home Assistant — project notes for Claude
+# Devialet Expert (pre Core Infinity) Remote for Home Assistant — project notes for Claude
 
 ## What this project is
 
-A Home Assistant custom component (`custom_components/devialet_expert_remote`) for the Devialet Expert (non-Pro, i.e.
-before the Core Infinity board) amplifier: a `media_player` entity with volume, mute, power and source selection.
-Minimum HA 2024.4.0.
+A Home Assistant custom component (`custom_components/devialet_expert_remote`) for Devialet Expert amplifiers from
+before the Core Infinity board (Pro and non-Pro models): a `media_player` entity with volume, mute, power and source
+selection. Minimum HA 2024.4.0.
 
 The UDP protocol is implemented by the `pydevialet-expert-nonpro` library, maintained upstream by Dimitris Lampridis at
 https://github.com/gnulabis/devimote. This repository holds only the HA component; protocol changes belong upstream.

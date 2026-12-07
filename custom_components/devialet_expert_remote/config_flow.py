@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-"""Config flow for the Devialet Expert (non-Pro) Remote integration."""
+"""Config flow for the Devialet Expert (pre Core Infinity) Remote integration."""
 
 from __future__ import annotations
 

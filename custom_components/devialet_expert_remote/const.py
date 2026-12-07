@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-"""Constants for the Devialet Expert (non-Pro) Remote integration."""
+"""Constants for the Devialet Expert (pre Core Infinity) Remote integration."""
 
 DOMAIN = "devialet_expert_remote"
 CONF_HOST = "host"
@@ -17,4 +17,4 @@ VOLUME_DB_MAX = -10.0
 VOLUME_DB_RANGE = 87.5  # VOLUME_DB_MAX - VOLUME_DB_MIN
 
 MANUFACTURER = "Devialet"
-MODEL = "Expert (non-Pro)"
+MODEL = "Expert (pre Core Infinity)"

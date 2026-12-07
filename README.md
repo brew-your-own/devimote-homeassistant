@@ -5,10 +5,11 @@ SPDX-FileCopyrightText: 2026 Renaud Bruyeron <bruyeron@gmail.com>
 SPDX-License-Identifier: CC0-1.0
 -->
 
-# Devialet Expert (non-Pro) Remote for Home Assistant
+# Devialet Expert (pre Core Infinity) Remote for Home Assistant
 
-Unofficial Home Assistant custom component for Devialet Expert (non-Pro) amplifiers.
-"Non-Pro" means hardware from before the Core Infinity board.
+Unofficial Home Assistant custom component for Devialet Expert amplifiers from before the
+Core Infinity board: both Pro and non-Pro models. Amplifiers with the Core Infinity board are
+not supported.
 
 It exposes the amplifier as a `media_player` entity with power, mute, volume and source
 selection. The UDP protocol is implemented by the
@@ -28,7 +29,7 @@ be reachable from HA to the amp — a standard firewall allow rule is sufficient
 ## Installation
 
 **Via HACS** — add this repository as a custom repository, then install
-"Devialet Expert (non-Pro) Remote".
+"Devialet Expert (pre Core Infinity) Remote".
 
 **Manually** — copy `custom_components/devialet_expert_remote/` into your HA
 `config/custom_components/` directory and restart Home Assistant.

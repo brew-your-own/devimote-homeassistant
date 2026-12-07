@@ -7,6 +7,18 @@
 Changelog
 =========
 
+0.4.1
+=====
+
+Changed
+-------
+- The manifest links point to the repository's new name,
+  https://github.com/brew-your-own/devimote-homeassistant.
+- The README states which amplifiers are supported: Devialet Expert models from before the
+  Core Infinity board, both Pro and non-Pro.
+- The integration is named "Devialet Expert (pre Core Infinity) Remote", and the device model
+  "Expert (pre Core Infinity)", instead of "(non-Pro)": Pro models are supported too.
+
 0.4.0
 =====
 

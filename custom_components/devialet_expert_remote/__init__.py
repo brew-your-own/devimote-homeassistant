@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-"""Devialet Expert (non-Pro) Remote integration for Home Assistant."""
+"""Devialet Expert (pre Core Infinity) Remote integration for Home Assistant."""
 
 # pylint: disable=import-error
 from homeassistant.config_entries import ConfigEntry

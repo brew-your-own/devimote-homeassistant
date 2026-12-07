@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-"""DataUpdateCoordinator for the Devialet Expert (non-Pro) Remote integration."""
+"""DataUpdateCoordinator for the Devialet Expert (pre Core Infinity) Remote integration."""
 
 import json
 import logging

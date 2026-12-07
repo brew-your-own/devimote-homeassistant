@@ -1,6 +1,6 @@
 {
   "domain": "devialet_expert_remote",
-  "name": "Devialet Expert (non-Pro) Remote",
+  "name": "Devialet Expert (pre Core Infinity) Remote",
   "categories": [
     "media_entertainment.speakers_audio"
   ],
@@ -8,12 +8,12 @@
     "@brew-your-own"
   ],
   "config_flow": true,
-  "documentation": "https://github.com/brew-your-own/devialet-pre-infinitycore-homeassistant",
+  "documentation": "https://github.com/brew-your-own/devimote-homeassistant",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/brew-your-own/devialet-pre-infinitycore-homeassistant/issues",
+  "issue_tracker": "https://github.com/brew-your-own/devimote-homeassistant/issues",
   "requirements": [
     "pydevialet-expert-nonpro@git+https://github.com/gnulabis/devimote@v0.2.0"
   ],
-  "version": "0.4.0"
+  "version": "0.4.1"
 }
