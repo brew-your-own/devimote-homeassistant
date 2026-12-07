@@ -77,6 +77,11 @@ CI: `pylint.yml` runs pylint, `reuse.yml` checks REUSE compliance, `hassfest.yml
 with Home Assistant's and HACS's validators. hassfest requires manifest keys in order (`domain`, `name`, then
 alphabetical) and allows no `homeassistant` key: the minimum HA version lives in `hacs.json`.
 
+**To do:** `hacs.yml` skips the HACS `brands` check (`ignore: brands`), since the domain is not in
+home-assistant/brands. The icon ships in the component's own `brand/` folder, which HA supports for custom
+integrations; it is untested whether the HACS action accepts that too. Try removing the `ignore` line: if HACS
+validation still passes, keep it removed; otherwise restore it, or submit the icon to home-assistant/brands.
+
 hassfest can be run locally (on Apple Silicon, `--platform linux/amd64` is needed):
 
 ```
