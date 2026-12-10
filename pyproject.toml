@@ -4,13 +4,13 @@
 
 [project]
 name = "devialet-expert-remote-homeassistant"
-version = "0.4.1"
+version = "0.5.0"
 description = "Home Assistant custom component for Devialet Expert (pre Core Infinity) amplifiers"
 requires-python = ">=3.10"
 license = "GPL-3.0-or-later"
 authors = [{ name = "Renaud Bruyeron", email = "bruyeron@gmail.com" }]
 dependencies = [
-    "pydevialet-expert-nonpro @ git+https://github.com/gnulabis/devimote@v0.2.0",
+    "devimote @ git+https://github.com/gnulabis/devimote@v0.3.0",
 ]
 
 [dependency-groups]

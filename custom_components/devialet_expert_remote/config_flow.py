@@ -13,7 +13,7 @@ import voluptuous as vol
 from homeassistant.config_entries import ConfigFlow, ConfigFlowResult
 # pylint: enable=import-error
 
-from pydevialet_expert_nonpro import DeviMoteBackEnd
+from devimote import DeviMoteBackEnd
 from .const import CONF_HOST, DOMAIN
 
 STEP_USER_DATA_SCHEMA = vol.Schema({

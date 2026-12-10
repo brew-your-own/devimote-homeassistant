@@ -13,7 +13,7 @@ not supported.
 
 It exposes the amplifier as a `media_player` entity with power, mute, volume and source
 selection. The UDP protocol is implemented by the
-[`pydevialet-expert-nonpro`](https://github.com/gnulabis/devimote) library, maintained
+[`devimote`](https://github.com/gnulabis/devimote) library, maintained
 upstream by Dimitris Lampridis; this repository contains only the Home Assistant
 integration.
 

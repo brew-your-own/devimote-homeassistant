@@ -14,12 +14,12 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 # pylint: enable=import-error
 
-from pydevialet_expert_nonpro import DeviMoteBackEnd
+from devimote import DeviMoteBackEnd
 from .const import DOMAIN, UPDATE_INTERVAL
 
 _LOGGER = logging.getLogger(__name__)
 
-LIBRARY_DIST = "pydevialet-expert-nonpro"
+LIBRARY_DIST = "devimote"
 
 
 def library_version() -> str:

@@ -12,7 +12,7 @@ A Home Assistant custom component (`custom_components/devialet_expert_remote`) f
 before the Core Infinity board (Pro and non-Pro models): a `media_player` entity with volume, mute, power and source
 selection. Minimum HA 2024.4.0.
 
-The UDP protocol is implemented by the `pydevialet-expert-nonpro` library, maintained upstream by Dimitris Lampridis at
+The UDP protocol is implemented by the `devimote` library, maintained upstream by Dimitris Lampridis at
 https://github.com/gnulabis/devimote. This repository holds only the HA component; protocol changes belong upstream.
 
 ---
@@ -26,7 +26,7 @@ custom_components/devialet_expert_remote/
   config_flow.py  ConfigFlow: "Add Integration" UI in HA Settings.
   media_player.py MediaPlayerEntity: volume, mute, power, source selection.
   const.py        Domain, update interval, volume range constants.
-  manifest.json   HA integration metadata; requires pydevialet-expert-nonpro.
+  manifest.json   HA integration metadata; requires devimote.
   strings.json, translations/en.json  UI strings.
   brand/          Integration icons (256 px icon.png, 512 px icon@2x.png); licensed via REUSE.toml.
 pyproject.toml    Dev environment only (pylint + the library); not a package.
@@ -58,9 +58,9 @@ The amp's status broadcasts on UDP 45454 must reach the HA host; across subnets 
 ### Library dependency
 
 The library is not on PyPI yet, so `manifest.json` requires it as a git URL pinned to an upstream tag
-(`pydevialet-expert-nonpro@git+https://github.com/gnulabis/devimote@v0.2.0`, with no spaces: hassfest rejects them).
+(`devimote@git+https://github.com/gnulabis/devimote@v0.3.0`, with no spaces: hassfest rejects them).
 `pyproject.toml` pins the same reference for the dev environment, and `.github/workflows/pylint.yml` installs it too:
-keep all three in step. Once the library is published, switch to a normal `pydevialet-expert-nonpro>=X.Y.Z`
+keep all three in step. Once the library is published, switch to a normal `devimote>=X.Y.Z`
 requirement.
 
 ---

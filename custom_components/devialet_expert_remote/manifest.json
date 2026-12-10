@@ -13,7 +13,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/brew-your-own/devimote-homeassistant/issues",
   "requirements": [
-    "pydevialet-expert-nonpro@git+https://github.com/gnulabis/devimote@v0.2.0"
+    "devimote@git+https://github.com/gnulabis/devimote@v0.3.0"
   ],
-  "version": "0.4.1"
+  "version": "0.5.0"
 }

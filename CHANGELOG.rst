@@ -7,6 +7,16 @@
 Changelog
 =========
 
+0.5.0
+=====
+
+Changed
+-------
+- The component requires the upstream library v0.3.0, renamed from ``pydevialet-expert-nonpro``
+  to ``devimote`` (distribution and import package). This version decodes Expert Pro status
+  packets, strips the NUL padding from device and input names, and shares the status port
+  with other programs on macOS and BSD.
+
 0.4.1
 =====
 
